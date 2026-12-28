@@ -1,0 +1,3 @@
+Day la tep van ban mau de kiem thu gui email kem dinh kem MIME Base64 qua SMTP.
+Khi xem bang RETR hoac VIEW, noi dung Base64 se duoc an an toan de chong tran man hinh.
+Dung lenh EXTRACT <local_id> de khoi phuc dung tep nay.

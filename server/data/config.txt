@@ -1,0 +1,6 @@
+# Dinh dang: username:password
+nguyenvana:123456
+lethanhdat:0386969
+admin:admin123
+truongducmanh:1111
+nguyenduyhung:9999
